@@ -1,0 +1,6 @@
+@MyWebApiWithMiddleware_HostAddress = http://localhost:5009
+
+GET {{MyWebApiWithMiddleware_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
